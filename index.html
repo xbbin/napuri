@@ -293,7 +293,7 @@
   const SUPABASE_URL = 'https://zqsqkxoiyhyxvryvvzrn.supabase.co';
   const SUPABASE_KEY = 'sb_publishable_h6GZPiCEK_BqIH5fu8suyw_8YkSiwvg';
   const PLAY_URL = 'https://play.google.com/store/apps/details?id=com.xbbin.napuri'; // 비어 있으면 앱 받기 버튼을 숨긴다
-  const BUILD = '20261118164347'; // 배포할 때마다 바뀐다
+  const BUILD = '20261207113333'; // 배포할 때마다 바뀐다
 
   // 새 버전 확인: GitHub Pages 는 페이지를 10분까지 캐시하고, 아이폰 홈 화면 앱은 더 오래 붙잡는다.
   // 배포 버전(version.json, 캐시 없이)과 다르면 캐시를 새로 받아 한 번만 다시 연다.
@@ -537,7 +537,7 @@
     $('meta').textContent = `${dateLabel} · ${pillar}일 ${pillarHanja}`;
     if (!rows.length) {
       $('quote').textContent = '이 날의 운세가 아직 없어요.';
-      main.innerHTML = `<p class="msg">운세는 매일 새벽에 만들어져요.<br>조금 뒤에 다시 열어 주세요.</p>${footer()}`;
+      main.innerHTML = `<p class="msg">오늘 운세는 매일 새벽에 열려요.<br>조금 뒤에 다시 와 주세요.</p>${footer()}`;
       bindFooter();
       return;
     }
@@ -1075,7 +1075,7 @@
         <p class="hint" id="hint">숫자 8자리로 적어 주세요. 예) 19920715</p>
         <div id="result"></div>
         <button class="primary" id="save" disabled>내 운세 보기</button>
-        <p class="privacy">생년월일은 이 기기에만 저장되고, 서버로 보내지 않아요.</p>
+        <p class="privacy">생년월일은 이 기기에만 저장돼요.</p>
       </div>${installHint()}<p class="note">나풀이의 띠 운세 · 궁합 · 별자리 · 타로는 재미와 참고용 정보예요.<br><a href="https://xbbin.github.io/napuri-policy/privacy.html" style="color:inherit">개인정보 처리방침</a> · © 2026 Napuri</p>`;
     bindFooter();
     const input = $('birth'), hint = $('hint'), result = $('result'), save = $('save');
